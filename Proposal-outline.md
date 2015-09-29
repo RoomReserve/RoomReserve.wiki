@@ -7,7 +7,10 @@
 ---Possible payment integration
 ---Comments for special room needs (e.g. lower beds)
 ---A nice and easy to use UI
-Room status (Occupied, unoccupied, needs cleaning)
+
+
+
+    Room status (Occupied, unoccupied, needs cleaning)
 Includes dates and times of room being checked out
 Has information of user such as First Name, Last Name, Group Affiliation, Rate per night, Check-in, Check-out, Duration of stay, Building, Room Number
 Building floor plans
